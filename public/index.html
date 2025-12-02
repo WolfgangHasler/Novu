@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure Blob Bilder-Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📷 Bilder-Upload zu Azure Blob Storage</h1>
+        </header>
+
+        <!-- Upload-Bereich -->
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                <div class="upload-content">
+                    <div class="upload-icon">📁</div>
+                    <p>Klicken Sie hier oder ziehen Sie ein Bild hierher</p>
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        Bild auswählen
+                    </button>
+                </div>
+            </div>
+            <div id="uploadStatus" class="status-message"></div>
+        </div>
+
+        <!-- Bilder-Galerie -->
+        <div class="gallery-section">
+            <div class="section-header">
+                <h2>Hochgeladene Bilder</h2>
+                <button class="btn btn-secondary" onclick="loadImages()">🔄 Aktualisieren</button>
+            </div>
+            <div id="loadingIndicator" class="loading">Lade Bilder...</div>
+            <div id="gallery" class="gallery"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
